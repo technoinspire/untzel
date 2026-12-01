@@ -18,7 +18,7 @@
     "@untzel/session": "workspace:*"
   },
   "devDependencies": {
-    "@types/audioworklet": "0.0.100",
+    "@types/audioworklet": "0.0.102",
     "@untzel/transport": "workspace:*"
   }
 }
