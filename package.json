@@ -36,13 +36,13 @@
     "share:links": "node tools/share/make-test-links.mjs"
   },
   "devDependencies": {
-    "@changesets/cli": "3.0.3",
-    "@swc/core": "1.16.13",
-    "@types/node": "24.19.1",
-    "dependency-cruiser": "18.5.0",
-    "fast-check": "4.10.2",
-    "typescript": "7.0.2",
-    "vite": "8.3.2",
-    "vitest": "5.0.3"
+    "@changesets/cli": "3.2.0",
+    "@swc/core": "1.16.32",
+    "@types/node": "24.19.5",
+    "dependency-cruiser": "18.9.1",
+    "fast-check": "5.0.1",
+    "typescript": "7.1.2",
+    "vite": "8.4.6",
+    "vitest": "5.1.2"
   }
 }

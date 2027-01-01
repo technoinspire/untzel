@@ -21,8 +21,8 @@
     "@untzel/skin-contract": "workspace:*"
   },
   "devDependencies": {
-    "@playwright/test": "1.63.0",
-    "vite": "8.3.2"
+    "@playwright/test": "1.66.1",
+    "vite": "8.4.6"
   },
   "exports": {
     "./mount": "./src/mount.ts",
